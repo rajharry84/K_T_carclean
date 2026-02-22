@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KT Car Clean</title>
+  <meta name="description" content="Reliable mobile car cleaning service in your area. Full valet, exterior wash, interior cleaning, wheel clean." />
+  <meta name="keywords" content="car wash, mobile valet, interior cleaning, exterior wash, car cleaning service">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <style>
+    html { scroll-behavior: smooth; }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Poppins', sans-serif; }
+    body { background: #0f172a; color: #e5e7eb; line-height: 1.6; }
+
+    /* NAVBAR */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: #020617;
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      padding: 14px;
+      z-index: 1000;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    nav a { color: #38bdf8; text-decoration: none; font-weight: 600; }
+    nav a:hover { color: white; }
+
+    /* HEADER */
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      padding: 120px 20px 60px;
+      gap: 40px;
+      text-align: center;
+    }
+    .hero-text h1 { font-size: 60px; font-weight: 800; color: #38bdf8; }
+    .hero-text p { font-size: 20px; margin: 15px 0; }
+    .hero-btn {
+      display: inline-block;
+      margin-top: 20px;
+      background: #38bdf8;
+      color: #020617;
+      padding: 14px 28px;
+      border-radius: 30px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    .hero-btn:hover { background: #0ea5e9; color: white; }
+
+    .hero-img img {
+      width: 340px;
+      border-radius: 16px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.6);
+      object-fit: cover;
+      loading: lazy;
+    }
+
+    section { padding: 80px 20px; text-align: center; }
+    h2 { color: #38bdf8; font-size: 38px; margin-bottom: 25px; }
+
+    /* CARDS */
+    .service-grid, .info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
+      gap: 25px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    .card, .info-card {
+      background: #020617;
+      padding: 30px 22px;
+      border-radius: 14px;
+      border: 1px solid rgba(255,255,255,0.08);
+      box-shadow: 0 6px 18px rgba(0,0,0,0.35);
+      transition: transform 0.25s, background 0.25s, box-shadow 0.25s;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+      background: #1e293b;
+      box-shadow: 0 12px 25px rgba(0,0,0,0.5);
+    }
+    .card i {
+      font-size: 36px;
+      color: #38bdf8;
+      margin-bottom: 15px;
+    }
+    .card h3 { font-size: 22px; margin-bottom: 12px; color: #ffffff; }
+    .card p { font-size: 16px; color: #cbd5e1; }
+
+    /* WHATSAPP */
+    .whatsapp {
+      background: linear-gradient(135deg,#16a34a,#15803d);
+      padding: 40px;
+      border-radius: 20px;
+      max-width: 900px;
+      margin: auto;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.5);
+    }
+    .whatsapp-btn {
+      display: inline-block;
+      margin-top: 20px;
+      background: white;
+      color: #15803d;
+      padding: 14px 28px;
+      border-radius: 30px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    .whatsapp-btn:hover { background: #d1fae5; }
+
+    /* FLOATING BUTTON */
+    .floating-wa {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25D366;
+      color: white;
+      padding: 16px 18px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+      z-index: 999;
+      transition: 0.3s;
+    }
+    .floating-wa:hover { transform: scale(1.1); }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #020617;
+      color: #38bdf8;
+    }
+
+    @media (max-width:768px){
+      .hero-text h1 { font-size: 42px; }
+      .hero-img img { width: 260px; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#services">Services</a>
+  <a href="#booking">Book</a>
+  <a href="#info">Info</a>
+</nav>
+
+<header id="home">
+  <div class="hero-text">
+    <h1>K&T CAR CLEAN</h1>
+    <p>Reliable Mobile Car Cleaning Service</p>
+    <a class="hero-btn" href="#booking">Book Now</a>
+  </div>
+  <div class="hero-img">
+    <img src="images/A_photograph_captures_a_car_cleaning_in_progress_w.png" alt="Car cleaning service" loading="lazy" />
+  </div>
+</header>
+
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="service-grid">
+    <div class="card"><i class="fas fa-car-side"></i><h3>Full Valet</h3><p>Complete inside & outside cleaning for your car.</p></div>
+    <div class="card"><i class="fas fa-bath"></i><h3>Exterior Wash</h3><p>Safe wash with shine finish to protect your paint.</p></div>
+    <div class="card"><i class="fas fa-vacuum"></i><h3>Interior Deep Clean</h3><p>Vacuum, wipe, and sanitize your car interior thoroughly.</p></div>
+    <div class="card"><i class="fas fa-wheelchair-move"></i><h3>Wheel & Tire Clean</h3><p>Clean rims and dress tyres for a polished look.</p></div>
+    <div class="card"><i class="fas fa-shield-alt"></i><h3>Paint Protection</h3><p>Apply wax or ceramic coating to protect your paintwork.</p></div>
+    <div class="card"><i class="fas fa-window-maximize"></i><h3>Glass & Window Cleaning</h3><p>Streak-free shine for windows and mirrors.</p></div>
+    <div class="card"><i class="fas fa-couch"></i><h3>Leather & Upholstery Care</h3><p>Condition and clean leather seats and fabric upholstery.</p></div>
+    <div class="card"><i class="fas fa-fan"></i><h3>Odor & Stain Removal</h3><p>Eliminate unpleasant smells and remove stubborn stains.</p></div>
+  </div>
+</section>
+
+<section id="booking">
+  <div class="whatsapp">
+    <h2>Book on WhatsApp</h2>
+    <p>Message us directly to arrange your car wash.</p>
+    <a class="whatsapp-btn" href="https://wa.me/447427353165?text=Hi%20KT%20Car%20Clean%2C%20I%20want%20to%20book%20a%20wash" target="_blank">Message Us</a>
+  </div>
+</section>
+
+<section id="info">
+  <h2>Business Information</h2>
+  <div class="info-grid">
+    <div class="info-card"><h3>Opening Times</h3><p>Mon&ndash;Thu: 5PM&ndash;8PM<br>Fri: Closed<br>Sat & Sun: 10AM&ndash;5PM</p></div>
+    <div class="info-card"><h3>Prices</h3><p>Inside &pound;10&ndash;&pound;12<br>Outside &pound;8&ndash;&pound;10<br>In & Out &pound;15&ndash;&pound;20</p></div>
+    <div class="info-card"><h3>Contact</h3><p>07427 353165</p></div>
+    <div class="info-card"><h3>Payments</h3><p>Bank Transfer<br>Cash</p></div>
+  </div>
+</section>
+
+<footer>© 2026 KT Car Clean</footer>
+
+<a class="floating-wa" href="https://wa.me/447427353165" target="_blank">WhatsApp</a>
+
+</body>
+</html>
